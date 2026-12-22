@@ -1,5 +1,6 @@
 "use client"
 
+import Link from 'next/link'
 import { useState } from "react"
 import Header from "../src/app/components/Header"
 import BusinessCardForm from "../src/app/components/BusinessCardForm"
@@ -51,7 +52,7 @@ export default function Home() {
         {/* Linkowanie wewnętrzne */}
         <section className="mt-12">
           <p className="text-gray-800">
-            Poznaj nasz <a href="/" className="underline hover:no-underline">darmowy generator QR</a> i
+            Poznaj nasz <Link href="/" className="underline hover:no-underline">darmowy generator QR</Link> i
             szybko twórz czytelne kody QR do wizytówek oraz materiałów firmowych.
           </p>
         </section>
